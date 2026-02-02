@@ -1,0 +1,52 @@
+.notificationContainer {
+    height: 50px;
+    background-color: var(--light-yellow);
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--alert-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    color: var(--black);
+}
+
+.alertText {
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.buttonGroup {
+    display: flex;
+    align-items: center;
+}
+
+.dismissButton {
+    background-color: var(--white);
+    border: 1px solid #999999;
+    color: var(--black);
+    padding: 6px 16px;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.dismissButton:hover {
+    background-color: var(--light-gray);
+}
+
+.changeAddressButton {
+    background-color: var(--golden-yellow);
+    border: none;
+    color: var(--black);
+    padding: 6px 16px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.changeAddressButton:hover {
+    filter: brightness(0.95);
+}

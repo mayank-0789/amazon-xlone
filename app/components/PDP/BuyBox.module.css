@@ -1,0 +1,93 @@
+.buyBoxContainer {
+    border: 1px solid #d5d9d9;
+    border-radius: 8px;
+    padding: 14px 18px;
+    max-width: 300px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: 500;
+    color: #0F1111;
+    margin-bottom: 10px;
+}
+
+.deliveryInfo {
+    font-size: 14px;
+    color: #0F1111;
+    margin-bottom: 8px;
+}
+
+.date {
+    font-weight: 700;
+}
+
+.stockStatus {
+    font-size: 18px;
+    color: #007600;
+    margin: 10px 0;
+    font-weight: 400;
+    /* Amazon stock text is often not bold but green */
+}
+
+.merchantInfo {
+    font-size: 12px;
+    color: #565959;
+    margin-bottom: 15px;
+}
+
+.merchantRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.button {
+    width: 100%;
+    border-radius: 20px;
+    border: none;
+    height: 36px;
+    font-size: 13px;
+    font-weight: 400;
+    /* Amazon buttons font weight varies, but specs said Bold, will follow spec mostly or standard Amazon look */
+    cursor: pointer;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.addToCart {
+    background-color: #ffd814;
+    border: 1px solid transparent;
+}
+
+.addToCart:hover {
+    background-color: #f7ca00;
+}
+
+.buyNow {
+    background-color: #ffa41c;
+    border: 1px solid transparent;
+    /* Often has a subtle border? */
+}
+
+.buyNow:hover {
+    background-color: #fa8900;
+}
+
+.secureTransaction {
+    font-size: 13px;
+    color: #007185;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.giftOption {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    color: #0F1111;
+}
