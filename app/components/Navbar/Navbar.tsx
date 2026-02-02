@@ -16,9 +16,9 @@ const Navbar = () => {
             <div className={styles.topNav}>
 
                 {/* Logo */}
-                <div className={styles.logoSection}>
+                <Link href="/" className={styles.logoSection}>
                     <AmazonLogo />
-                </div>
+                </Link>
 
                 {/* Location Indicator */}
                 <div className={styles.locationIndicator}>
